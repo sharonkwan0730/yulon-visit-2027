@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="2027/3/19（五）裕隆集團企業參訪介紹：認識裕隆集團的事業版圖與參訪行程。">
-<title>2027/3/19（五）裕隆集團企業參訪</title>
+<title>一起去裕隆企業參訪｜2027/3/19（五）</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -23,13 +23,16 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC"
 h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.02em}
 p{margin:0}
 .hero{background:var(--blue);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.2rem)}
-.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
 .top h1{font-size:clamp(20px,4.2vw,50px);font-weight:900;white-space:nowrap}
 .top .tag{font-size:clamp(18px,2vw,24px);font-weight:700;color:#fff;margin-top:12px}
 .top p{color:#d6e6f7;margin-top:10px;max-width:34em}
-.count{background:#fff;color:var(--blue);border-radius:10px;padding:12px 20px;text-align:center;white-space:nowrap}
-.count b{display:block;font-size:44px;line-height:1;font-weight:900;color:#b03a00}
-.count span{font-size:14px;font-weight:700}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px 48px;align-items:center}
+.top .head{grid-column:1/-1}
+.info{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.info li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;align-items:baseline;background:rgba(255,255,255,.1);border-left:4px solid var(--org);border-radius:4px;padding:10px 16px}
+.info li span{color:#d6e6f7;font-size:14px;font-weight:700}
+.info li b{font-size:18px;font-weight:700;color:#fff}
+@media(max-width:760px){.top{grid-template-columns:1fr}}
 .fig{position:relative;height:250px;margin-top:20px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .stop{cursor:pointer}
@@ -54,18 +57,52 @@ p{margin:0}
 .facts span{display:block;color:var(--mute);font-size:15px}
 h2.sec{font-size:clamp(26px,3.4vw,40px);font-weight:900}
 .lead{color:var(--mute);margin-top:8px;max-width:40em}
-.quiz{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:12px;margin-top:20px}
-.quiz button{font:inherit;font-size:18px;font-weight:700;text-align:left;min-height:84px;padding:14px 18px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-.quiz button:hover{border-color:var(--sky)}
-.quiz button small{display:block;font-size:14px;font-weight:400;color:var(--mute);margin-top:4px}
-.quiz button.yes{border-color:var(--green);background:light-dark(#edf6e5,#1b2e12)}
-.quiz button.no{border-color:#e60219;background:light-dark(#fde9ea,#3a1418)}
-.score{margin-top:14px;font-weight:700;color:var(--orgink);min-height:1.6em}
+.facts-head{margin-top:44px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+.facts-head h2{font-size:clamp(22px,2.6vw,30px);font-weight:900}
+.facts-head p{color:var(--mute)}
+.quiz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+@media(max-width:900px){.quiz{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.quiz{grid-template-columns:1fr}}
+.card .ind{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;color:var(--orgink);background:var(--cream);border-radius:999px;padding:2px 12px}
+.card{border-radius:10px;border:2px solid var(--line);background:var(--bg);padding:14px 18px;display:flex;flex-direction:column;gap:10px}
+.card b{font-size:19px}
+.card small{display:block;font-size:14px;color:var(--mute)}
+.card .pick{display:flex;gap:8px}
+.card .pick button{flex:1;font:inherit;font-size:16px;font-weight:700;min-height:44px;border-radius:8px;border:2px solid var(--blue2);background:transparent;color:var(--blue2);cursor:pointer}
+.card .pick button:hover{background:var(--blue2);color:var(--bg)}
+.card.right{border-color:var(--green);background:light-dark(#edf6e5,#1b2e12)}
+.card.wrong{border-color:#e60219;background:light-dark(#fde9ea,#3a1418)}
+.card .res{font-weight:700;font-size:15px}
+.qbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:16px}
+.score{font-weight:700;color:var(--orgink);font-size:18px}
+.reset{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.reset:hover{border-color:var(--sky)}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--org);color:#fff;font-size:20px;font-weight:900;text-decoration:none;padding:14px 28px;border-radius:999px;box-shadow:0 4px 0 #b03a00;transition:transform .15s}
+.cta:hover{transform:translateY(-2px)}
+.cta:active{transform:translateY(2px);box-shadow:0 2px 0 #b03a00}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:20px}
+.cta-row span{color:#d6e6f7;font-weight:700}
+.signup{background:var(--org);color:#fff}
+.signup .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px 48px;align-items:center}
+.signup h2{font-size:clamp(28px,3.8vw,46px);font-weight:900}
+.signup ol{margin:18px 0 0;padding-left:1.4em;display:grid;gap:8px;font-size:18px;font-weight:500}
+.signup .box{background:#fff;color:#1c2733;border-radius:14px;padding:28px;display:grid;gap:18px}
+.signup .box .meta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px}
+.signup .box strong{font-size:30px;font-weight:900;color:#b03a00;line-height:1.2}
+.signup .box .meta span{color:#566270;font-size:15px;font-weight:700}
+.signup .box .cta{background:var(--blue);box-shadow:0 4px 0 #08386f;font-size:22px;justify-content:center;width:100%}
+.signup .box .fields{border-top:1px solid #e3e7eb;padding-top:14px}
+.signup .box .fields p{color:#566270;font-size:14px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:#f3f6fa;border-radius:999px;padding:4px 12px;font-size:14px;color:#1c2733;white-space:nowrap}
+@media(max-width:700px){.signup .grid{grid-template-columns:1fr}}
 .ticket{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);background:var(--cream);border-radius:14px;overflow:hidden;margin-top:24px}
 .stub{background:var(--org);color:#fff;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;border-right:3px dashed var(--cream)}
 .stub .d{font-size:clamp(34px,4vw,48px);font-weight:900;line-height:1.1;white-space:nowrap;margin-block:6px}
 .stub p{font-weight:700;font-size:18px}
-.legs{padding:28px;display:grid;gap:16px}
+.legs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.legs .leg{background:var(--cream);border-radius:12px;padding:22px 24px;align-content:start}
+@media(max-width:760px){.legs{grid-template-columns:1fr}}
 .leg{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:baseline}
 .leg .n{font-size:22px;font-weight:900;color:var(--orgink)}
 .leg h3{font-size:22px;font-weight:900}
@@ -86,12 +123,19 @@ h2.sec{font-size:clamp(26px,3.4vw,40px);font-weight:900}
 <header class="band hero">
 <div class="wrap">
 <div class="top">
-<div>
-<h1>2027/3/19（五）一起去裕隆</h1>
+<div class="head">
+<h1>一起去裕隆企業參訪</h1>
 <p class="tag">從造車到你手機裡的叫車 App</p>
-<p>裕隆集團不只做車。沿著這條路，看看他們做了哪些事，2027/3/19（五）再一起走進總管理處企業參訪。</p>
 </div>
-<div class="count" aria-live="polite"><span>距離參訪還有</span><b id="days">–</b><span>天・2027/3/19（五）</span></div>
+<div>
+<p style="margin-top:0">裕隆集團不只做車。沿著這條路，看看他們做了哪些事，2027/3/19（五）再一起走進總管理處企業參訪。</p>
+<div class="cta-row"><a class="cta js-signup" href="https://forms.cloud.microsoft/r/wYf51gdjPX" target="_blank" rel="noopener">立即報名 →</a><span>名額約 15 名，報名只要 1 分鐘</span></div>
+</div>
+<ul class="info">
+<li><span>時間</span><b>2027/3/19（五）下午，約 4 小時</b></li>
+<li><span>地點</span><b>裕隆集團總管理處</b></li>
+<li><span>名額</span><b>培訓學員，約 15 名</b></li>
+</ul>
 </div>
 <div class="fig" id="road" role="group" aria-label="裕隆集團事業路線圖，點選站點查看各事業"></div>
 <p class="hint">點路上的站點，小車會開過去。也可以用方向鍵切換。</p>
@@ -102,7 +146,8 @@ h2.sec{font-size:clamp(26px,3.4vw,40px);font-weight:900}
 <section class="band" style="padding-top:0">
 <div class="wrap">
 <div class="detail" id="detail" aria-live="polite"></div>
-<div class="facts">
+<div class="facts-head"><h2>集團整體一覽</h2><p>不分事業，整個裕隆集團的樣貌</p></div>
+<div class="facts" style="margin-top:16px">
 <div><b>約 7 成</b><span>集團業績來自汽車價值鏈</span></div>
 <div><b>6 家</b><span>上市公司：裕隆、裕日車、中華車、裕融、江申、嘉裕</span></div>
 <div><b>480 萬+</b><span>LINE GO 註冊用戶</span></div>
@@ -114,31 +159,33 @@ h2.sec{font-size:clamp(26px,3.4vw,40px);font-weight:900}
 <section class="band" style="background:var(--panel)">
 <div class="wrap">
 <h2 class="sec">小測驗：哪些是裕隆集團的？</h2>
-<p class="lead">點一下卡片看答案。有些你可能每天都在用。</p>
+<p class="lead">每張卡片選「是」或「不是」，看你答對幾題。有些你可能每天都在用。</p>
 <div class="quiz" id="quiz"></div>
-<p class="score" id="score"></p>
+<div class="qbar"><p class="score" id="score">答對 0 / 6</p><button type="button" class="reset" id="reset">重新作答</button></div>
 </div>
 </section>
 
 <section class="band">
 <div class="wrap">
-<h2 class="sec">2027/3/19（五）企業參訪：走進裕隆集團總管理處</h2>
-<p class="lead">認識企業、看看工作環境，也聽聽大型集團怎麼把 AI 用在日常工作。</p>
-<div class="ticket">
-<div class="stub">
-<div><div class="d">2027/3/19（五）</div><p>下午・約 4 小時</p></div>
-<p>裕隆集團總管理處<br>整合集團資源、推動事業協同的大本營</p>
-</div>
+<h2 class="sec">當天行程</h2>
 <div class="legs">
 <div class="leg"><span class="n">1</span><h3>企業介紹</h3><p>裕隆集團的發展，以及總管理處在策略、營運、人資、數位轉型與品牌上做什麼</p></div>
 <div class="leg"><span class="n">2</span><h3>環境介紹</h3><p>實地參觀，看看大型企業集團的工作現場</p></div>
 <div class="leg"><span class="n">3</span><h3>AI 工具應用</h3><p>裕隆 AI 同仁分享集團內部怎麼用 AI，並帶大家用 AI 工具處理一個實際工作情境</p></div>
 </div>
 </div>
-<div class="who">
-<div><b>誰可以參加</b><span>培訓學員，名額約 15 名</span></div>
-<div><b>怎麼報名</b><span>報名方式與時間另行公告</span></div>
-<div><b>先做功課</b><span>想一想：你最想用 AI 解決工作上的哪件事？</span></div>
+</section>
+
+<section class="band signup" id="signup">
+<div class="wrap grid">
+<div>
+<h2>想親眼看看裕隆總管理處？現在就報名</h2>
+<p style="margin-top:16px;font-size:18px;font-weight:500">報名前先想一想：你最想用 AI 解決工作上的哪件事？帶著問題去，收穫會更多。</p>
+</div>
+<div class="box">
+<div class="meta"><strong>名額約 15 名</strong><span>約 1 分鐘填完</span></div>
+<a class="cta js-signup" href="https://forms.cloud.microsoft/r/wYf51gdjPX" target="_blank" rel="noopener">填寫報名表 →</a>
+<div class="fields"><p>報名表會問：</p><div class="chips"><span>姓名</span><span>學校系所</span><span>電話</span><span>e-mail</span><span>有興趣的裕隆集團公司</span></div></div>
 </div>
 </div>
 </section>
@@ -205,21 +252,27 @@ const ro=new ResizeObserver(draw);ro.observe(road);
 draw();show();
 
 const q=[
-['LINE GO','叫車 App',1,'是！裕隆集團的移動服務平台'],
-['格上租車','租車服務',1,'是！集團的租賃事業'],
-['新店裕隆城','購物中心',1,'是！由裕隆舊廠區開發'],
-['yoxi','叫車 App',0,'不是，這是和泰集團的'],
-['NISSAN 汽車','汽車品牌',1,'是！由裕隆日產代理'],
-['TOYOTA 汽車','汽車品牌',0,'不是，台灣由和泰汽車代理']
+['LINE GO','叫車 App',1,'是！裕隆集團的移動服務平台','移動服務'],
+['格上租車','租車服務',1,'是！集團的租賃事業','租賃'],
+['新店裕隆城','購物中心',1,'是！由裕隆舊廠區開發','不動產與零售'],
+['yoxi','叫車 App',0,'不是，這是和泰集團的','移動服務'],
+['NISSAN 汽車','汽車品牌',1,'是！由裕隆日產代理','汽車'],
+['TOYOTA 汽車','汽車品牌',0,'不是，台灣由和泰汽車代理','汽車']
 ];
 const quiz=document.getElementById('quiz'),score=document.getElementById('score');
-quiz.innerHTML=q.map((x,i)=>`<button type="button" data-i="${i}">${x[0]}<small>${x[1]}・點我看答案</small></button>`).join('');
-let seen=new Set();
-quiz.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=q[+b.dataset.i];b.className=x[2]?'yes':'no';b.innerHTML=`${x[0]}<small>${x[3]}</small>`;seen.add(b.dataset.i);score.textContent=seen.size===q.length?'全部翻完了！6 個裡有 4 個是裕隆集團的。':`已翻開 ${seen.size} / ${q.length}`});
+let ans={};
+function renderQuiz(){
+quiz.innerHTML=q.map((x,i)=>{const a=ans[i];if(a===undefined)return`<div class="card"><div><b>${x[0]}</b><small>${x[1]}</small><span class="ind">行業：${x[4]}</span></div><div class="pick"><button type="button" data-i="${i}" data-v="1">是</button><button type="button" data-i="${i}" data-v="0">不是</button></div></div>`;const ok=a===x[2];return`<div class="card ${ok?'right':'wrong'}"><div><b>${x[0]}</b><small>${x[1]}</small><span class="ind">行業：${x[4]}</span></div><p class="res">${ok?'答對了！':'答錯了！'}${x[3]}</p></div>`}).join('');
+const n=Object.keys(ans).length,right=Object.keys(ans).filter(i=>ans[i]===q[i][2]).length;
+score.textContent=n===q.length?`答對 ${right} / ${q.length}！${right===q.length?'你已經很懂裕隆了，3/19 一起去現場看看吧':'3/19 去現場會更清楚'}`:`答對 ${right} / ${q.length}`;
+}
+quiz.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;ans[+b.dataset.i]=+b.dataset.v;renderQuiz()});
+document.getElementById('reset').addEventListener('click',()=>{ans={};renderQuiz()});
+renderQuiz();
 
-const target=new Date('2027-03-19T00:00:00+08:00');
-const days=Math.ceil((target-new Date())/86400000);
-document.getElementById('days').textContent=days>0?days:'今天';
+const FORM_URL='https://forms.cloud.microsoft/r/wYf51gdjPX';
+if(FORM_URL)document.querySelectorAll('.js-signup').forEach(a=>{a.href=FORM_URL;a.target='_blank';a.rel='noopener'});
+
 }
 </script>
 </body>
