@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="資誠 Open Day 企業交流介紹：跟著一家公司長大，認識資誠各團隊在做什麼。">
+<title>一起去資誠 Open Day｜溫世仁文教基金會</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, for trainees: lively but clear, sister page of the Yulon visit
+   IDEA grow a company with 資誠: a client firm grows from a shop to a global tower, and at each stage one 資誠 team helps
+   PICTURE a growth skyline of seven buildings rising left to right on a ground line; the chosen stage lights orange
+   COLOUR SWF deep blue hero band, orange accent, cream highlights, white panels
+   TYPE Noto Sans TC 900 + Noto Sans TC
+   LAYOUT laptop: title row + info, full-width skyline, detail panel under it; phone: title, info, skyline, panel stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1724);--ink:light-dark(#1c2733,#eef2f6);--mute:light-dark(#566270,#a9b5c2);--blue:#004ca0;--blue2:light-dark(#004ca0,#5aa7f0);--org:#ed5a0a;--orgink:light-dark(#b03a00,#ff9a5c);--cream:light-dark(#fce8c5,#3a2a14);--panel:light-dark(#f3f6fa,#152233);--line:light-dark(#d9dee2,#26364a);--green:#70b92c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.02em}
+p{margin:0}
+.hero{background:var(--blue);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.2rem)}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px 48px;align-items:center}
+.top .head{grid-column:1/-1}
+.top h1{font-size:clamp(26px,4.2vw,50px);font-weight:900;white-space:nowrap}
+.top .tag{font-size:clamp(18px,2vw,24px);font-weight:700;margin-top:12px}
+.top p.intro{color:#d6e6f7;max-width:34em}
+.pill-tbd{display:inline-block;margin-top:16px;background:var(--org);color:#fff;font-weight:900;font-size:16px;padding:8px 18px;border-radius:999px}
+.info{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.info li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;align-items:baseline;background:rgba(255,255,255,.1);border-left:4px solid var(--org);border-radius:4px;padding:10px 16px}
+.info li span{color:#d6e6f7;font-size:14px;font-weight:700}
+.info li b{font-size:18px;font-weight:700}
+.info li small{display:block;font-size:14px;font-weight:500;color:#d6e6f7;margin-top:2px}
+h2.sec{font-size:clamp(26px,3.4vw,40px);font-weight:900}
+.lead{color:var(--mute);margin-top:8px;max-width:44em}
+.fig{position:relative;height:320px;margin-top:22px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.bld{cursor:pointer}
+.bld:focus{outline:none}
+.bld:focus-visible .face{stroke:#fff;stroke-width:3}
+.bld .grow{transition:transform .6s cubic-bezier(.3,1.4,.5,1);transform-box:fill-box;transform-origin:50% 100%}
+@media(prefers-reduced-motion:reduce){.bld .grow{transition:none}}
+.hint{color:#d6e6f7;font-size:14px;margin-top:14px}
+.detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px;background:var(--panel);border-radius:14px;padding:28px;margin-top:-28px;position:relative;border:1px solid var(--line)}
+.detail .num{color:var(--orgink);font-weight:900;font-size:16px}
+.detail h2{font-size:clamp(26px,3vw,36px);font-weight:900;color:var(--blue2);margin-top:4px}
+.detail .prob{margin-top:10px;font-size:17px;background:var(--bg);border-left:4px solid var(--org);border-radius:4px;padding:10px 14px}
+.detail .prob b{display:block;font-size:13px;color:var(--mute)}
+.team{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:grid;gap:10px}
+.team .tt{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.team .tt small{font-size:13px;font-weight:700;color:var(--mute)}
+.team .tt b{font-size:24px;font-weight:900}
+.hire{font-size:12px;font-weight:700;color:#3d7a12;background:#edf6e5;border-radius:999px;padding:2px 10px}
+.hire.n{color:var(--mute);background:var(--panel)}
+.svc{background:var(--panel);border-radius:8px;padding:12px 14px}
+.svc b{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}
+.svc ul{margin:0;padding-left:1.2em;display:grid;gap:2px;font-size:15px}
+.more{font-size:14px;font-weight:700;color:var(--blue2)}
+.tn{font-size:.62em;font-weight:700;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.job{font-size:14px;font-weight:700;color:#fff;background:#3d7a12;border-radius:999px;padding:6px 14px;text-decoration:none}
+.job:hover{background:#2f610d}
+.jl a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.team .row{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.team .row div{background:var(--panel);border-radius:8px;padding:10px 12px;font-size:15px}
+.team .row b{display:block;font-size:13px;color:var(--mute)}
+.navs{display:flex;gap:8px;margin-top:4px}
+.navs button{font:inherit;font-size:14px;font-weight:700;min-height:40px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.navs button:disabled{opacity:.35;cursor:default}
+.facts-head{margin-top:44px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+.facts-head h2{font-size:clamp(22px,2.6vw,30px);font-weight:900}
+.facts-head p{color:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 28px;margin-top:16px}
+.facts div{border-top:2px solid var(--ink);padding-top:10px}
+.facts b{font-size:clamp(26px,3vw,38px);font-weight:900;color:var(--blue2);line-height:1.15}
+.facts span{display:block;color:var(--mute);font-size:15px}
+.flow{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;counter-reset:s}
+.flow li{background:var(--cream);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px;counter-increment:s}
+.flow li::before{content:counter(s);font-weight:900;font-size:22px;color:var(--orgink)}
+.flow li b{font-size:17px}
+.flow li span{font-size:14px;color:var(--mute)}
+.src{font-size:13px;color:var(--mute);margin-top:12px}
+.quiz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.card{border-radius:10px;border:2px solid var(--line);background:var(--bg);padding:14px 18px;display:flex;flex-direction:column;gap:10px;justify-content:space-between}
+.card b{font-size:17px;line-height:1.4}
+.card .pick{display:flex;gap:8px}
+.card .pick button{flex:1;font:inherit;font-size:16px;font-weight:700;min-height:44px;border-radius:8px;border:2px solid var(--blue2);background:transparent;color:var(--blue2);cursor:pointer}
+.card .pick button:hover{background:var(--blue2);color:var(--bg)}
+.card.right{border-color:var(--green);background:light-dark(#edf6e5,#1b2e12)}
+.card.wrong{border-color:#e60219;background:light-dark(#fde9ea,#3a1418)}
+.card .res{font-weight:700;font-size:15px}
+.qbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:16px}
+.score{font-weight:700;color:var(--orgink);font-size:18px}
+.reset{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.prep{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.prep div{border-left:4px solid var(--org);background:var(--panel);border-radius:4px;padding:14px 18px}
+.prep b{display:block;font-size:17px;margin-bottom:4px}
+.prep span{color:var(--mute);font-size:15px}
+.prep a{color:var(--blue2);font-weight:700}
+.soon{background:var(--org);color:#fff}
+.soon .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:center}
+.soon h2{font-size:clamp(26px,3.6vw,42px);font-weight:900}
+.soon p{font-size:18px;margin-top:12px}
+.soon .box{background:#fff;color:#1c2733;border-radius:14px;padding:24px;display:grid;gap:10px}
+.soon .box strong{font-size:24px;font-weight:900;color:#b03a00}
+.soon .box span{color:#566270;font-size:15px}
+.foot{font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+@media(max-width:1000px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.top{grid-template-columns:1fr}.detail{grid-template-columns:1fr}.soon .grid{grid-template-columns:1fr}.prep{grid-template-columns:1fr}.quiz{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.top{display:flex;flex-direction:column;align-items:stretch}.top .head{order:1}.top .journey{order:2}.top>div:not(.head):not(.journey){order:3}.top .info{order:4}}
+@media(max-width:600px){
+.fig{height:240px}
+.hint{font-size:13px}
+.detail{padding:18px;gap:16px;margin-top:0;border-radius:10px}
+.detail h2{font-size:24px}
+.detail .prob{font-size:15px}
+.team{padding:14px}
+.team .tt b{font-size:20px}
+.team .row{grid-template-columns:1fr}
+.team .row div{font-size:14px}
+.band{padding-block:28px}
+.top h1{font-size:30px}
+.top .tag{font-size:17px}
+.top p.intro{font-size:15px}
+.info{grid-template-columns:1fr}
+.info li{grid-template-columns:3.2em minmax(0,1fr);padding:9px 12px}
+.info li b{font-size:15px}
+.info li small{font-size:12px}
+.facts{gap:14px}
+.facts b{font-size:22px}
+.facts span{font-size:13px}
+h2.sec{font-size:24px}
+.lead{font-size:15px}
+.flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.flow li{padding:12px}
+.flow li b{font-size:15px}
+.flow li span{font-size:13px}
+.quiz{gap:8px}
+.card{padding:12px;gap:8px}
+.card b{font-size:15px}
+.card .pick button{font-size:15px;min-height:40px}
+.card .res{font-size:13px}
+.soon h2{font-size:26px}
+.soon p{font-size:15px}
+}
+.foot .org{margin-top:8px;font-weight:700}
+</style>
+</head>
+<body>
+
+
+<header class="band hero">
+<div class="wrap top">
+<div class="head">
+<h1>一起去資誠 Open Day</h1>
+<p class="tag">陪一家公司長大，看資誠在做什麼</p>
+</div>
+<div>
+<p class="intro">資誠是 PwC 全球聯盟在台灣的成員所。一家公司從創業、上市到走向國際，每個階段都會遇到不同問題，資誠各團隊就是這時候來幫忙的人。這次企業交流會帶大家走進事務所，直接和資誠同仁聊職涯。</p>
+<span class="pill-tbd">日期確定後公告</span>
+</div>
+<ul class="info">
+<li><span>時間</span><b>預計 2027 年 3–4 月<small>確切日期待資誠確認後公告</small></b></li>
+<li><span>地點</span><b>資誠聯合會計師事務所<small>台北市信義區基隆路一段 333 號（國貿大樓）・待確認</small></b></li>
+<li><span>對象</span><b>培訓學員<small>名額與報名方式另行公告</small></b></li>
+</ul>
+<div class="journey" style="grid-column:1/-1">
+<div class="fig" id="road" role="group" aria-label="陪一家公司長大：七個成長階段"></div>
+<p class="hint">點每一棟樓，看公司在那個階段遇到什麼問題、資誠哪個團隊來幫忙。也可以用左右方向鍵切換。</p>
+</div>
+</div>
+</header>
+
+<main>
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<div class="detail" id="detail" aria-live="polite"></div>
+
+<div class="facts-head"><h2>資誠整體一覽</h2><p>不分團隊，整個資誠的樣貌</p></div>
+<div class="facts">
+<div><b>1970 年</b><span>在台灣成立，PwC 全球聯盟成員所</span></div>
+<div><b>7 大服務</b><span>審計、稅務法律、財務顧問、管理顧問等</span></div>
+<div><b>6 大產業</b><span>金融、生技醫療、數位經濟、智慧製造、能源轉型、半導體</span></div>
+<div><b>4 類校園職缺</b><span class="jl"><a href="https://www.pwc.tw/zh/careers/campus/job-search.html" target="_blank" rel="noopener">審計</a>、<a href="https://www.pwc.tw/zh/careers/campus/job-search.html" target="_blank" rel="noopener">稅務</a>、<a href="https://www.pwc.tw/zh/careers/campus/job-search.html" target="_blank" rel="noopener">風險及控制</a>、<a href="https://www.pwc.tw/zh/careers/campus/job-search.html" target="_blank" rel="noopener">企業永續</a>（2026 秋季徵才）</span></div>
+</div>
+</div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+<div class="wrap">
+<h2 class="sec">Open Day 當天大概會做什麼</h2>
+<p class="lead">資誠公開說明 Open Day 是「走進工作現場、和不同領域的同仁交流、了解工作內容與職涯發展」。以下流程參考資誠過去的學生活動與 PwC 其他地區的 Open Day 整理，正式議程以資誠公告為準。</p>
+<ol class="flow">
+<li><b>報到與破冰</b><span>認識同組夥伴與帶隊同仁</span></li>
+<li><b>認識資誠</b><span>事務所介紹、各服務團隊在做什麼</span></li>
+<li><b>走進工作現場</b><span>參觀辦公環境，看真實的工作日常</span></li>
+<li><b>團隊交流</b><span>和審計、稅務、顧問、永續等同仁聊天</span></li>
+<li><b>職涯與招募</b><span>新人培訓、職涯路徑、實習與職缺說明</span></li>
+<li><b>Q&amp;A</b><span>把想問的問題直接問清楚</span></li>
+</ol>
+<p class="src">參考資料：資誠 2026 秋季徵才公告（Open Day 參訪活動）、2026 資誠稅務營簡章、PwC 廣州與新加坡學生 Open Day／Career Discovery Day 公開資訊。</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2 class="sec">小測驗：你對資誠了解多少？</h2>
+<p class="lead">每張卡片選「是」或「不是」，看你答對幾題。</p>
+<div class="quiz" id="quiz"></div>
+<div class="qbar"><p class="score" id="score">答對 0 / 6</p><button type="button" class="reset" id="reset">重新作答</button></div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<h2 class="sec">參訪前先做功課</h2>
+<div class="prep">
+<div><b>想一個問題</b><span>你最想問資誠同仁什麼？例如「第一年的工作日常長怎樣」「非會計系能做哪些職務」。</span></div>
+<div><b>逛一下官網</b><span>先看看<a href="https://www.pwc.tw/zh.html" target="_blank" rel="noopener">資誠官網</a>的服務與產業，挑一個你最有興趣的團隊。</span></div>
+<div><b>看看招募頁</b><span>到資誠官網看<a href="https://www.pwc.tw/zh/careers/campus.html" target="_blank" rel="noopener">校園招募</a>、<a href="https://www.pwc.tw/zh/careers/campus/job-search.html" target="_blank" rel="noopener">校園職缺搜尋</a>與<a href="https://www.pwc.tw/zh/careers/pre-consultant-program.html" target="_blank" rel="noopener">顧問實習專案</a>，想想自己適合哪個團隊。</span></div>
+</div>
+</div>
+</section>
+
+<section class="band soon">
+<div class="wrap grid">
+<div>
+<h2>想走進四大會計師事務所？</h2>
+<p>資誠 Open Day 預計在 2027 年 3–4 月舉辦。日期、名額與報名方式確定後，會在培訓課程中公告，請留意。</p>
+</div>
+<div class="box"><strong>日期確定後公告</strong><span>預計 2027 年 3–4 月・對象為培訓學員</span></div>
+</div>
+</section>
+</main>
+
+<footer class="band foot"><div class="wrap">資料整理自資誠官網、資誠 2026 秋季徵才公告與相關學生活動簡章；各階段服務整理自資誠官網，階段劃分為方便學員理解，實際內容以資誠為準。行程細節由資誠與基金會討論後確認。</div><div class="wrap org">主辦單位：溫世仁文教基金會</div></footer>
+
+<script>
+{
+const S=[
+{st:'創業起步',p:'有一個好點子，要怎麼變成能募到資金、能經營下去的公司？',team:'創新創業',h:0,w:'資誠的「創業成長加速器」自 2018 年成立，已培育 79 家新創、協助募資超過 10 億元，結合財務、稅務、法律與管理顧問陪新創成長。',sv:['創業成長加速器（Scale Programme）','新創生態圈大調查','資誠創投俱樂部（投資媒合）','企業與新創合作解決方案'],u:'https://www.pwc.tw/zh/services/start-up.html'},
+{st:'擴張成長',p:'要找投資人、或想買下另一家公司，這家公司到底值多少錢？',team:'財務顧問',h:0,w:'在企業找資金、做併購時，從評估、執行到併購後整合全程協助。',sv:['企業籌資諮詢','企業併購諮詢','價值評估','財務／商業盡職調查'],u:'https://www.pwc.tw/zh/services/deals.html'},
+{st:'準備上市',p:'要上市櫃、公開財報，怎麼讓投資人相信這些數字？',team:'審計／確信',tn:'查核財報與永續報告',j:'https://www.pwc.tw/zh/careers/campus/job-search.html',jl:'審計確信',h:1,w:'查核財務報表，也協助企業規劃公開發行與上市櫃，面對資本市場。',sv:['審計簽證服務','公開發行及上市（櫃）專案輔導與規劃','資本市場服務','籌資諮詢服務'],u:'https://www.pwc.tw/zh/services/assurance.html'},
+{st:'走向國際',p:'到海外設據點、派員工出國，各國的稅和法規要怎麼處理？',team:'稅務法律',j:'https://www.pwc.tw/zh/careers/campus/job-search.html',jl:'稅務',h:1,w:'協助企業處理跨國稅務與法規，也服務台商到海外布局、外商來台投資。',sv:['國際稅務諮詢','跨境外派','兩岸商務及稅務','東南亞及印度業務'],u:'https://www.pwc.tw/zh/focus/mncs.html'},
+{st:'制度上軌道',p:'公司變大、員工變多，流程和風險要怎麼管才不會出錯？',team:'風險及控制',j:'https://www.pwc.tw/zh/careers/campus/job-search.html',jl:'風險服務',h:1,w:'協助企業建立內部控制與風險管理，遇到危機時也能維持營運。',sv:['內部控制相關諮詢','風險及控制諮詢','危機管理（營運持續計畫）','科技風險（含資安）'],u:'https://www.pwc.tw/zh/focus/rng.html'},
+{st:'數位升級',p:'想用 AI 提升效率，又擔心資安和資料外洩，該從哪裡開始？',team:'AI x 數位轉型',j:'https://www.pwc.tw/zh/careers/pre-consultant-program.html',jl:'顧問實習專案',h:0,w:'從數位藍圖、AI 應用場景到員工 AI 能力，一步步協助企業轉型。',sv:['數位策略規劃','AI 策略藍圖（從概念驗證開始）','組織變革與人才賦能','全員 AI 思維與數位能力培訓'],u:'https://www.pwc.tw/zh/focus/digital-transformation.html'},
+{st:'永續轉型',p:'客戶和投資人要求減碳、公開永續資訊，要怎麼做？',team:'企業永續',j:'https://www.pwc.tw/zh/careers/campus/job-search.html',jl:'永續與氣候變遷',h:1,w:'協助企業規劃永續策略、邁向淨零，並做好 ESG 資訊揭露。',sv:['永續發展策略規劃','ESG 資訊揭露（含報告撰寫）','淨零碳排','供應鏈管理'],u:'https://www.pwc.tw/zh/services/csr-consulting.html'}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const road=document.getElementById('road'),detail=document.getElementById('detail');let cur=0;
+function draw(){
+ const W=road.clientWidth,H=road.clientHeight,n=S.length,narrow=W<560;
+ const m=narrow?18:40,gw=(W-2*m)/n,base=H-(narrow?40:62);
+ const bw=Math.min(gw*.62,narrow?34:70);
+ let g='';
+ /* ground and growth line */
+ g+=`<rect x="0" y="${base}" width="${W}" height="${H-base}" fill="#003a7a"/>`;
+ g+=`<path d="M0 ${base+0.5}H${W}" stroke="#7fb0e0" stroke-width="2"/>`;
+ const pts=S.map((x,i)=>{const cx=m+gw*(i+.5),h=(narrow?34:44)+i*((base-(narrow?60:70))-(narrow?34:44))/(n-1);return[cx,h]});
+ g+=`<path d="${pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+(base-p[1]-(narrow?16:22)).toFixed(1)).join('')}" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 6"/>`;
+ pts.forEach(([cx,h],i)=>{const on=i===cur,x=cx-bw/2,y=base-h;
+  const wins=[];const cols=narrow?2:Math.max(2,Math.floor(bw/16));const rows=Math.max(1,Math.floor((h-14)/(narrow?11:14)));
+  for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){wins.push(`<rect x="${(x+6+c*((bw-12)/cols)+1).toFixed(1)}" y="${(y+8+r*(narrow?11:14)).toFixed(1)}" width="${((bw-12)/cols-3).toFixed(1)}" height="${narrow?5:7}" rx="1" fill="${on?'#fff3dd':'#bcd6f2'}" opacity="${on?1:.7}"/>`)}
+  let top='';
+  if(i===3)top=`<circle cx="${cx}" cy="${y-9}" r="${narrow?6:9}" fill="none" stroke="${on?'#ed5a0a':'#bcd6f2'}" stroke-width="2"/><path d="M${cx-(narrow?6:9)} ${y-9}h${narrow?12:18}M${cx} ${y-(narrow?15:18)}v${narrow?12:18}" stroke="${on?'#ed5a0a':'#bcd6f2'}" stroke-width="1.5"/>`;
+  if(i===5)top=`<path d="M${cx} ${y-2}v-${narrow?10:14}" stroke="${on?'#ed5a0a':'#bcd6f2'}" stroke-width="2"/><circle cx="${cx}" cy="${y-(narrow?13:17)}" r="3" fill="${on?'#ed5a0a':'#bcd6f2'}"/>`;
+  if(i===6)top=`<path d="M${cx-8} ${y-2}c0-10 6-15 16-15-1 10-6 15-16 15z" fill="#70b92c"/>`;
+  if(i===2)top=`<rect x="${cx-12}" y="${y-12}" width="24" height="10" rx="2" fill="${on?'#ed5a0a':'#bcd6f2'}"/>`;
+  g+=`<g class="bld" tabindex="0" role="button" data-i="${i}" aria-label="第 ${i+1} 站 ${esc(S[i].st)}：${esc(S[i].team)}" aria-pressed="${on}"><g class="grow" style="transform:scaleY(${on?1.06:1})">
+  <rect class="face" x="${x}" y="${y}" width="${bw}" height="${h}" rx="3" fill="${on?'#ed5a0a':'#2f6db5'}"/>
+  <rect x="${x+bw-6}" y="${y}" width="6" height="${h}" fill="#000" opacity=".14"/>${wins.join('')}${top}</g>
+  <rect x="${x-6}" y="${y-30}" width="${bw+12}" height="${h+30}" fill="transparent"/>
+  <circle cx="${cx}" cy="${base+(narrow?14:20)}" r="${narrow?10:12}" fill="${on?'#ed5a0a':'#fff'}"/>
+  <text x="${cx}" y="${base+(narrow?18:25)}" text-anchor="middle" font-size="${narrow?12:14}" font-weight="900" fill="${on?'#fff':'#004ca0'}">${i+1}</text>
+  ${narrow?'':`<text x="${cx}" y="${base+50}" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">${esc(S[i].st)}</text>`}</g>`});
+ road.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="false">${g}</svg>`;
+}
+function show(){const x=S[cur];
+ detail.innerHTML=`<div><p class="num">第 ${cur+1} 站／${S.length}・${esc(x.st)}</p><h2>${esc(x.st)}</h2><p class="prob"><b>公司遇到的問題</b>${esc(x.p)}</p><div class="navs"><button type="button" id="prev" ${cur?'':'disabled'}>← 上一站</button><button type="button" id="next" ${cur<S.length-1?'':'disabled'}>下一站 →</button></div></div>
+ <div class="team"><div class="tt"><small>資誠來幫忙的團隊</small><b>${esc(x.team)}${x.tn?`<span class="tn">（${esc(x.tn)}）</span>`:''}</b>${x.h?'<span class="hire">2026 秋季徵才有開放應屆職缺</span>':'<span class="hire n">2026 秋季徵才未列此類應屆職缺</span>'}</div><p>${esc(x.w)}</p><div class="svc"><b>資誠官網列出的服務</b><ul>${x.sv.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></div><div class="links"><a class="more" href="${x.u}" target="_blank" rel="noopener">看資誠官網的「${esc(x.team)}」頁面 →</a>${x.j?`<a class="job" href="${x.j}" target="_blank" rel="noopener">${x.h?'看「'+esc(x.jl)+'」校園職缺 →':'看資誠「顧問實習專案」→'}</a>`:''}</div></div>`;
+ document.getElementById('prev').onclick=()=>go(cur-1);document.getElementById('next').onclick=()=>go(cur+1)}
+function go(i){if(i<0||i>=S.length)return;cur=i;draw();show()}
+road.addEventListener('click',e=>{const b=e.target.closest('.bld');if(b)go(+b.dataset.i)});
+road.addEventListener('keydown',e=>{const b=e.target.closest('.bld');if(b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(+b.dataset.i);road.querySelector(`.bld[data-i="${cur}"]`).focus()}});
+document.addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('input,button,.bld'))return;if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+new ResizeObserver(draw).observe(road);
+draw();show();
+
+const q=[
+['資誠是 PwC 全球聯盟在台灣的成員所',1,'是 PwC 全球聯盟的成員所'],
+['資誠只做查帳，沒有其他服務',0,'還有稅務法律、顧問、永續、AI 轉型等服務'],
+['資誠在台灣成立於 1970 年',1,'1970 年成立，已經超過 50 年'],
+['勤業眾信是資誠的子公司',0,'勤業眾信是 Deloitte 在台灣的成員所，是另一家四大'],
+['資誠 2026 秋季徵才有開放「企業永續」應屆職缺',1,'審計、稅務、風險及控制、企業永續四類','https://www.pwc.tw/zh/careers/campus/job-search.html'],
+['資誠有教育基金會舉辦學生活動，例如稅務營',1,'財團法人資誠教育基金會有舉辦資誠稅務營']];
+const quiz=document.getElementById('quiz'),score=document.getElementById('score');let ans={};
+function renderQuiz(){quiz.innerHTML=q.map((x,i)=>{const a=ans[i];if(a===undefined)return`<div class="card"><b>${esc(x[0])}</b><div class="pick"><button type="button" data-i="${i}" data-v="1">是</button><button type="button" data-i="${i}" data-v="0">不是</button></div></div>`;const ok=a===x[1];return`<div class="card ${ok?'right':'wrong'}"><b>${esc(x[0])}</b><p class="res">${ok?'答對了！':'答錯了！'}${esc(x[2])}${x[3]?` <a href="${x[3]}" target="_blank" rel="noopener">看校園職缺 →</a>`:''}</p></div>`}).join('');
+const n=Object.keys(ans).length,r=Object.keys(ans).filter(i=>ans[i]===q[i][1]).length;
+score.textContent=n===q.length?`答對 ${r} / ${q.length}！${r===q.length?'你已經很懂資誠了，Open Day 一起去現場看看吧':'Open Day 去現場會更清楚'}`:`答對 ${r} / ${q.length}`}
+quiz.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;ans[+b.dataset.i]=+b.dataset.v;renderQuiz()});
+document.getElementById('reset').addEventListener('click',()=>{ans={};renderQuiz()});
+renderQuiz();
+}
+</script>
+
+</body>
+</html>
